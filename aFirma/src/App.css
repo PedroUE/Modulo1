@@ -1,0 +1,44 @@
+.app {
+  display: grid;
+  gap: 18px;
+  padding: 24px;
+  text-align: left;
+}
+
+.app h1 {
+  margin-bottom: 6px;
+}
+
+.bloco {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+  background: #fff;
+}
+
+.linha {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.bloco button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+.bloco input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #cfcfcf;
+}
+
+@media (max-width: 768px) {
+  .app {
+    padding: 14px;
+  }
+}
